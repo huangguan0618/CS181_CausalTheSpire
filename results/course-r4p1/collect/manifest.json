@@ -1,0 +1,16 @@
+{
+  "arm": "R4",
+  "policy": "ema",
+  "parent_sha256": "e530446c957fbeeda04dd81d859f2ecd1996ef947058505a591e2f30cb5d27fa",
+  "teacher_sha256": "c8a7ca1c4192d51245db76fada53df00b3df8d19988e36d21cc34904939ceae0",
+  "parent_path": "runs/sameobs-4m-r4-full/trained/arm-4.pt",
+  "host_dll_sha256": "f000348fc033ad2cc0962f20c801e9a8e31e399ca8c1c06625723b4fa6ffb603",
+  "character": "IRONCLAD",
+  "ascension": 10,
+  "start_seed": 961001,
+  "target_games": 960,
+  "max_rejected": 40,
+  "nodes_per_game": 8,
+  "sample_seed": 240612,
+  "collector_sha": "713b865b41dae6bc0401ac3ea2c5150a2a2943180ab57de16675bc83bf4e3a6e"
+}

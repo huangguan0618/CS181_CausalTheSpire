@@ -1,0 +1,11 @@
+{
+  "identity": "9e3213b8d60a7932e231801684db3ec94bcc102bde23b5be6cfdd6be3d75bc8b",
+  "arm": "R3SignedNorm",
+  "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+  "version": 240,
+  "updates": 240,
+  "samples_seen": 7680,
+  "ce_samples": 468,
+  "ce_batches": 212,
+  "sha256": "84fe5e331a824bb1ba981c2d338a6b4dbdbb2568d960519e74eeb2f4dc6e4a4b"
+}

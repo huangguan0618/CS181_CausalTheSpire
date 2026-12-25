@@ -1,0 +1,10 @@
+{
+  "identity": "6c8afe72e87d96daa4d52b1e2828a846eab73421584d06d39cb80585f2137c55",
+  "arm": "ScratchU",
+  "updates": 26896,
+  "samples_seen": 6885168,
+  "parent_sha256": "7581d5fbfc42bcb94fec61a139f2a4e4aed5f672cc55b5deb5693100d157726a",
+  "eligible": 0,
+  "seconds": 11119.739549833816,
+  "sha256": "cb31ef1839901bc71987817deb64de120cd0734cee2d01eca8f9156bda507c7b"
+}

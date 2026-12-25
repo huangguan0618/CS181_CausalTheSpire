@@ -1,0 +1,1629 @@
+{
+  "wins": {
+    "ScratchU": 370,
+    "R3": 379,
+    "ScratchUAllTeacher": 380,
+    "R3AllTeacher": 392,
+    "ScratchUMatchedTeacher": 350,
+    "R3MatchedTeacher": 374,
+    "ScratchUPositiveOnly": 350,
+    "R3PositiveOnly": 388,
+    "ScratchUSignedNorm": 360,
+    "R3SignedNorm": 388,
+    "ScratchUSigned": 377,
+    "R3Signed": 402,
+    "ScratchURandomMatched": 369,
+    "R3RandomMatched": 393
+  },
+  "n_by_arm": {
+    "ScratchU": 500,
+    "R3": 500,
+    "ScratchUAllTeacher": 500,
+    "R3AllTeacher": 500,
+    "ScratchUMatchedTeacher": 500,
+    "R3MatchedTeacher": 500,
+    "ScratchUPositiveOnly": 500,
+    "R3PositiveOnly": 499,
+    "ScratchUSignedNorm": 500,
+    "R3SignedNorm": 500,
+    "ScratchUSigned": 500,
+    "R3Signed": 500,
+    "ScratchURandomMatched": 500,
+    "R3RandomMatched": 500
+  },
+  "excluded": {
+    "R3PositiveOnly": [
+      840148
+    ]
+  },
+  "execution": {
+    "archive": {
+      "by_seed": {
+        "840001": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840017": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840033": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840049": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840065": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840081": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840097": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840113": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840129": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840145": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840161": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840177": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840193": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840209": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840225": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840241": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840257": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840273": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840289": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840305": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840321": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840337": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840353": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840369": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840385": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840401": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840417": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840433": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840449": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840465": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840481": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        },
+        "840497": {
+          "signature": {
+            "gpu": "NVIDIA GeForce RTX 3090",
+            "compute_capability": [
+              8,
+              6
+            ],
+            "torch_version": "2.10.0+cu128",
+            "cuda_version": "12.8",
+            "cublas_workspace_config": ":4096:8",
+            "host_command": [
+              "dotnet",
+              "SpireHost.dll",
+              "--serve"
+            ]
+          },
+          "devices": {
+            "cuda:0": 2
+          },
+          "groups_validated": 2
+        }
+      },
+      "runtime": {
+        "compute_capability": [
+          8,
+          6
+        ],
+        "torch_version": "2.10.0+cu128",
+        "cuda_version": "12.8",
+        "cublas_workspace_config": ":4096:8",
+        "host_command": [
+          "dotnet",
+          "SpireHost.dll",
+          "--serve"
+        ]
+      }
+    },
+    "by_seed": {
+      "840001": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840017": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840033": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840049": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840065": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840081": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840097": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840113": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840129": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840145": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840161": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840177": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840193": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840209": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840225": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840241": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840257": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840273": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840289": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840305": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840321": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840337": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840353": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840369": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840385": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840401": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840417": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840433": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840449": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840465": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840481": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      },
+      "840497": {
+        "signature": {
+          "gpu": "NVIDIA GeForce RTX 3090",
+          "compute_capability": [
+            8,
+            6
+          ],
+          "torch_version": "2.10.0+cu128",
+          "cuda_version": "12.8",
+          "cublas_workspace_config": ":4096:8",
+          "host_command": [
+            "dotnet",
+            "SpireHost.dll",
+            "--serve"
+          ]
+        },
+        "devices": {
+          "cuda:0": 12
+        },
+        "groups_validated": 12
+      }
+    },
+    "runtime": {
+      "compute_capability": [
+        8,
+        6
+      ],
+      "torch_version": "2.10.0+cu128",
+      "cuda_version": "12.8",
+      "cublas_workspace_config": ":4096:8",
+      "host_command": [
+        "dotnet",
+        "SpireHost.dll",
+        "--serve"
+      ]
+    }
+  },
+  "signed_posthoc": {
+    "ScratchUSigned vs ScratchU": {
+      "n": 500,
+      "gained": 57,
+      "lost": 50,
+      "net": 7,
+      "pp": 1.4000000000000001,
+      "ci95_pp": [
+        -2.6,
+        5.4
+      ],
+      "p": 0.5620926850537895
+    },
+    "ScratchUSigned vs ScratchUAllTeacher": {
+      "n": 500,
+      "gained": 56,
+      "lost": 59,
+      "net": -3,
+      "pp": -0.6,
+      "ci95_pp": [
+        -4.8,
+        3.4
+      ],
+      "p": 0.8521555266297131
+    },
+    "R3Signed vs R3": {
+      "n": 500,
+      "gained": 69,
+      "lost": 46,
+      "net": 23,
+      "pp": 4.6,
+      "ci95_pp": [
+        0.4,
+        8.8
+      ],
+      "p": 0.03975050512654258
+    },
+    "R3Signed vs R3AllTeacher": {
+      "n": 500,
+      "gained": 62,
+      "lost": 52,
+      "net": 10,
+      "pp": 2.0,
+      "ci95_pp": [
+        -2.2,
+        6.2
+      ],
+      "p": 0.3993731868805384
+    }
+  },
+  "primary": {
+    "ScratchUSignedNorm vs ScratchUAllTeacher": {
+      "n": 500,
+      "gained": 54,
+      "lost": 74,
+      "net": -20,
+      "pp": -4.0,
+      "ci95_pp": [
+        -8.4,
+        0.4
+      ],
+      "p": 0.09269003089837793,
+      "holm_p": 0.18538006179675587
+    },
+    "R3SignedNorm vs R3AllTeacher": {
+      "n": 500,
+      "gained": 56,
+      "lost": 60,
+      "net": -4,
+      "pp": -0.8,
+      "ci95_pp": [
+        -5.0,
+        3.4
+      ],
+      "p": 0.7807391284762694,
+      "holm_p": 0.7807391284762694
+    }
+  },
+  "exploratory": {
+    "ScratchUSignedNorm vs ScratchUMatchedTeacher": {
+      "n": 500,
+      "gained": 81,
+      "lost": 71,
+      "net": 10,
+      "pp": 2.0,
+      "ci95_pp": [
+        -2.8,
+        7.0
+      ],
+      "p": 0.4655089982676943,
+      "holm_p": 1.0
+    },
+    "ScratchUMatchedTeacher vs ScratchURandomMatched": {
+      "n": 500,
+      "gained": 68,
+      "lost": 87,
+      "net": -19,
+      "pp": -3.8,
+      "ci95_pp": [
+        -8.6,
+        1.0
+      ],
+      "p": 0.14799763102341487,
+      "holm_p": 1.0
+    },
+    "ScratchUSignedNorm vs ScratchUSigned": {
+      "n": 500,
+      "gained": 57,
+      "lost": 74,
+      "net": -17,
+      "pp": -3.4000000000000004,
+      "ci95_pp": [
+        -7.8,
+        1.2
+      ],
+      "p": 0.16188152458394658,
+      "holm_p": 1.0
+    },
+    "ScratchUSignedNorm vs ScratchUPositiveOnly": {
+      "n": 500,
+      "gained": 72,
+      "lost": 62,
+      "net": 10,
+      "pp": 2.0,
+      "ci95_pp": [
+        -2.6,
+        6.6
+      ],
+      "p": 0.4369905490859722,
+      "holm_p": 1.0
+    },
+    "ScratchUSignedNorm vs ScratchU": {
+      "n": 500,
+      "gained": 68,
+      "lost": 78,
+      "net": -10,
+      "pp": -2.0,
+      "ci95_pp": [
+        -6.8,
+        2.8
+      ],
+      "p": 0.45648223496512574,
+      "holm_p": 1.0
+    },
+    "R3SignedNorm vs R3MatchedTeacher": {
+      "n": 500,
+      "gained": 67,
+      "lost": 53,
+      "net": 14,
+      "pp": 2.8000000000000003,
+      "ci95_pp": [
+        -1.6,
+        7.004999999999927
+      ],
+      "p": 0.23520336797252467,
+      "holm_p": 1.0
+    },
+    "R3MatchedTeacher vs R3RandomMatched": {
+      "n": 500,
+      "gained": 58,
+      "lost": 77,
+      "net": -19,
+      "pp": -3.8,
+      "ci95_pp": [
+        -8.4,
+        0.8
+      ],
+      "p": 0.12101372565511773,
+      "holm_p": 1.0
+    },
+    "R3SignedNorm vs R3Signed": {
+      "n": 500,
+      "gained": 52,
+      "lost": 66,
+      "net": -14,
+      "pp": -2.8000000000000003,
+      "ci95_pp": [
+        -7.0,
+        1.4
+      ],
+      "p": 0.23126568219748736,
+      "holm_p": 1.0
+    },
+    "R3SignedNorm vs R3PositiveOnly": {
+      "n": 499,
+      "gained": 55,
+      "lost": 55,
+      "net": 0,
+      "pp": 0.0,
+      "ci95_pp": [
+        -4.008016032064128,
+        4.008016032064128
+      ],
+      "p": 1.0,
+      "holm_p": 1.0
+    },
+    "R3SignedNorm vs R3": {
+      "n": 500,
+      "gained": 72,
+      "lost": 63,
+      "net": 9,
+      "pp": 1.7999999999999998,
+      "ci95_pp": [
+        -2.8,
+        6.4
+      ],
+      "p": 0.4912624577829226,
+      "holm_p": 1.0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{"event": "pool_verified", "games": 200, "pool": "sameobs-4m-full/warm-start", "samples": 151572}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-full/dagger", "samples": 276146}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-r2-full/dagger", "samples": 410567}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-r3-full/dagger", "samples": 436527}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-r4-full/dagger", "samples": 446480}

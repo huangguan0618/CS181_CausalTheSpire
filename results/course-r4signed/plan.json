@@ -1,0 +1,92 @@
+{
+  "R4USigned": {
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "arm": 3,
+    "baseline": "R4U",
+    "updates": 26896,
+    "samples_seen": 6885168,
+    "config": {
+      "batch_size": 256,
+      "ema_decay": 0.995,
+      "epochs": 4,
+      "lr": 0.0001,
+      "min_lr": 5e-06,
+      "same_observation": true,
+      "seed": 2401,
+      "temperature": 1.0,
+      "warmup_steps": 200
+    },
+    "source_manifest_sha256": "71f2c4fe688798267dccffc8240045ee07745dd48af77341f724e9e3253e5c19",
+    "auxiliary": {
+      "model": "R3",
+      "source": "course-causal-1224",
+      "batch_size": 32,
+      "seed": 240612,
+      "batches_per_epoch": 60,
+      "weight": "1",
+      "anchor": 1,
+      "normalization": "batch",
+      "t": "fraction at auxiliary batch midpoint"
+    }
+  },
+  "R4WSigned": {
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "arm": 4,
+    "baseline": "R4",
+    "updates": 26896,
+    "samples_seen": 6885168,
+    "config": {
+      "batch_size": 256,
+      "ema_decay": 0.995,
+      "epochs": 4,
+      "lr": 0.0001,
+      "min_lr": 5e-06,
+      "same_observation": true,
+      "seed": 2401,
+      "temperature": 1.0,
+      "warmup_steps": 200
+    },
+    "source_manifest_sha256": "71f2c4fe688798267dccffc8240045ee07745dd48af77341f724e9e3253e5c19",
+    "auxiliary": {
+      "model": "R3",
+      "source": "course-causal-1224",
+      "batch_size": 32,
+      "seed": 240612,
+      "batches_per_epoch": 60,
+      "weight": "1",
+      "anchor": 1,
+      "normalization": "batch",
+      "t": "fraction at auxiliary batch midpoint"
+    }
+  },
+  "R4WEarlySigned": {
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "arm": 4,
+    "baseline": "R4",
+    "updates": 26896,
+    "samples_seen": 6885168,
+    "config": {
+      "batch_size": 256,
+      "ema_decay": 0.995,
+      "epochs": 4,
+      "lr": 0.0001,
+      "min_lr": 5e-06,
+      "same_observation": true,
+      "seed": 2401,
+      "temperature": 1.0,
+      "warmup_steps": 200
+    },
+    "source_manifest_sha256": "71f2c4fe688798267dccffc8240045ee07745dd48af77341f724e9e3253e5c19",
+    "auxiliary": {
+      "model": "R3",
+      "source": "course-causal-1224",
+      "batch_size": 32,
+      "seed": 240612,
+      "batches_per_epoch": 60,
+      "weight": "4*max(0,1-2t)",
+      "anchor": 1,
+      "normalization": "batch",
+      "t": "fraction at auxiliary batch midpoint"
+    }
+  }
+}

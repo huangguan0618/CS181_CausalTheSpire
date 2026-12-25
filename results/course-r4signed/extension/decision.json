@@ -1,0 +1,20 @@
+{
+  "selected": {
+    "R4WSigned": "R4",
+    "R4WEarlySigned": "R4"
+  },
+  "wins": {
+    "R3": 379,
+    "R4U": 414,
+    "R4": 417,
+    "R4USigned": 408,
+    "R4WSigned": 420,
+    "R4WEarlySigned": 418
+  },
+  "rule": "strictly greater",
+  "baseline": {
+    "R4USigned": "R4U",
+    "R4WSigned": "R4",
+    "R4WEarlySigned": "R4"
+  }
+}

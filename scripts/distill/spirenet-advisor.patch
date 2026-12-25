@@ -1,0 +1,16 @@
+diff --git a/host/SpireHost.Obs/Protocol/ProtocolServer.cs b/host/SpireHost.Obs/Protocol/ProtocolServer.cs
+--- a/host/SpireHost.Obs/Protocol/ProtocolServer.cs
++++ b/host/SpireHost.Obs/Protocol/ProtocolServer.cs
+@@ -368 +368 @@
+-            | ResetFlag.Calc4Truth;
++            | ResetFlag.Calc4Truth | ResetFlag.Calc5Truth | ResetFlag.Calc6Truth;
+diff --git a/py/spire/tactical_mech.py b/py/spire/tactical_mech.py
+--- a/py/spire/tactical_mech.py
++++ b/py/spire/tactical_mech.py
+@@ -156,0 +157,6 @@
++
++def require_localization_tables() -> None:
++    if not load_localization_tables():
++        raise FileNotFoundError("set SPIREHOST_LOCALIZATION to the prepared game bundle")
++
++

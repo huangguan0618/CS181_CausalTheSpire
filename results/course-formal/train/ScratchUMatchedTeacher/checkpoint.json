@@ -1,0 +1,11 @@
+{
+  "identity": "0750022ff7815c4ba19ad93e3cd74de7c75e186d1f06c3624437df4e79a62011",
+  "arm": "ScratchUMatchedTeacher",
+  "parent_sha256": "cb31ef1839901bc71987817deb64de120cd0734cee2d01eca8f9156bda507c7b",
+  "version": 240,
+  "updates": 240,
+  "samples_seen": 7648,
+  "ce_samples": 500,
+  "ce_batches": 196,
+  "sha256": "c44ce7304aa17accf7ee2730d3d5a4d96967305111bb4f8b822b74d3d09f27fa"
+}

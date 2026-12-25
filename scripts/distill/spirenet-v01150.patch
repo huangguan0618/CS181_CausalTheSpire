@@ -1,0 +1,112 @@
+diff --git a/host/tools/prepare_game_dir.py b/host/tools/prepare_game_dir.py
+--- a/host/tools/prepare_game_dir.py
++++ b/host/tools/prepare_game_dir.py
+@@ -29,5 +29,5 @@
+-PINNED_VERSION = "v0.114.0"
+-PINNED_STS2_SHA256 = "ddceb87905b6096deb7be975922e24a53992453675df26df545b1c46b1826c5d"
+-# LocalizationBootstrap accepts this bundle (the one this script builds from the v0.114.0 SlayTheSpire2.pck).
+-PINNED_BUNDLE_SHA256 = "930ad636b677c4088f68aa3490191884b474cc43877fa27d872951e9524fd6eb"
++PINNED_VERSION = "v0.115.0"
++PINNED_STS2_SHA256 = "395dc11003ea6abed934d9ce13cec62c151715b30399a0d7805978a4e3bdbbf0"
++# LocalizationBootstrap accepts the bundle from the pinned v0.115.0 installation.
++PINNED_BUNDLE_SHA256 = "8032728c0cbe221caa4208aabb7773d76cced0a9ad1981beb87661beae56cf3f"
+ BUNDLE_NAME = "fair-localization-eng.json"
+diff --git a/host/make-publicized.sh b/host/make-publicized.sh
+--- a/host/make-publicized.sh
++++ b/host/make-publicized.sh
+@@ -7 +7 @@
+-  --expect-sha256 ddceb87905b6096deb7be975922e24a53992453675df26df545b1c46b1826c5d
++  --expect-sha256 395dc11003ea6abed934d9ce13cec62c151715b30399a0d7805978a4e3bdbbf0
+diff --git a/host/SpireHost.Core/Boot/GameAssemblies.cs b/host/SpireHost.Core/Boot/GameAssemblies.cs
+--- a/host/SpireHost.Core/Boot/GameAssemblies.cs
++++ b/host/SpireHost.Core/Boot/GameAssemblies.cs
+@@ -16,2 +16,2 @@
+-    /// <summary>SHA256 of the unmodified sts2.dll v0.114.0 (commit a7b9a9c0).</summary>
+-    public const string PinnedSts2Sha256 = "ddceb87905b6096deb7be975922e24a53992453675df26df545b1c46b1826c5d";
++    /// <summary>SHA256 of the unmodified sts2.dll v0.115.0 (commit 5b7e59a8).</summary>
++    public const string PinnedSts2Sha256 = "395dc11003ea6abed934d9ce13cec62c151715b30399a0d7805978a4e3bdbbf0";
+@@ -20,3 +20,3 @@
+-    public const string PinnedVersion = "v0.114.0";
++    public const string PinnedVersion = "v0.115.0";
+ 
+-    public const string PinnedCommit = "a7b9a9c0";
++    public const string PinnedCommit = "5b7e59a8";
+diff --git a/host/SpireHost.Core/Boot/Bootstraps.cs b/host/SpireHost.Core/Boot/Bootstraps.cs
+--- a/host/SpireHost.Core/Boot/Bootstraps.cs
++++ b/host/SpireHost.Core/Boot/Bootstraps.cs
+@@ -101,5 +101,5 @@
+-    /// <summary>SHA256 of the v0.114.0 English bundle that host\tools\prepare_game_dir.py builds from SlayTheSpire2.pck.</summary>
+-    public const string ExpectedBundleSha256 = "930ad636b677c4088f68aa3490191884b474cc43877fa27d872951e9524fd6eb";
++    /// <summary>SHA256 of the v0.115.0 English bundle that host\tools\prepare_game_dir.py builds from SlayTheSpire2.pck.</summary>
++    public const string ExpectedBundleSha256 = "8032728c0cbe221caa4208aabb7773d76cced0a9ad1981beb87661beae56cf3f";
+ 
+-    /// <summary>SHA256 of the identical v0.114.0 English bundle without a trailing LF.</summary>
+-    public const string ExpectedBundleSha256NoTrailingLf = "dae3f5c34f045ef580fe2ae7731383d3eae8831fa8363829cca35f47e63373b2";
++    /// <summary>SHA256 of the identical v0.115.0 English bundle without a trailing LF.</summary>
++    public const string ExpectedBundleSha256NoTrailingLf = "4ce873e0237b31ed719c4c24c8eeac08b2a85faac501748b6f11d2566b19a4bb";
+@@ -120,4 +120,4 @@
+-        if (root.GetProperty("version").GetString() != "v0.114.0" || root.GetProperty("language").GetString() != "eng")
++        if (root.GetProperty("version").GetString() != GameAssemblies.PinnedVersion || root.GetProperty("language").GetString() != "eng")
+         {
+-            throw new InvalidOperationException("Localization bundle is not v0.114.0/eng.");
++            throw new InvalidOperationException($"Localization bundle is not {GameAssemblies.PinnedVersion}/eng.");
+         }
+diff --git a/host/SpireHost.Core/Boot/VeteranProfile.cs b/host/SpireHost.Core/Boot/VeteranProfile.cs
+--- a/host/SpireHost.Core/Boot/VeteranProfile.cs
++++ b/host/SpireHost.Core/Boot/VeteranProfile.cs
+@@ -115,2 +115,2 @@
+-            cs.TotalWins = 1;
+-            cs.TotalLosses = 1;
++            cs.StandardStats.TotalWins = 1;
++            cs.StandardStats.TotalLosses = 1;
+@@ -168 +168 @@
+-        if (p.NumberOfRuns <= 0 || p.EnableFtues || p.Epochs.Count < EpochCount)
++        if (new UnlockState(p).NumberOfRuns <= 0 || p.EnableFtues || p.Epochs.Count < EpochCount)
+@@ -218 +218 @@
+-        Require(unlock.NumberOfRuns > 0 && p.NumberOfRuns > 0, "NumberOfRuns must be > 0 (tutorial branches)");
++        Require(unlock.NumberOfRuns > 0, "NumberOfRuns must be > 0 (tutorial branches)");
+@@ -247 +247 @@
+-            Require(cs != null && cs.MaxAscension == 10 && cs.TotalWins + cs.TotalLosses > 0, "character stats incomplete: " + c.Id.Entry);
++            Require(cs != null && cs.MaxAscension == 10 && cs.StandardStats.TotalWins + cs.StandardStats.TotalLosses > 0, "character stats incomplete: " + c.Id.Entry);
+diff --git a/host/SpireHost.Driver/HookCache.Previews.cs b/host/SpireHost.Driver/HookCache.Previews.cs
+--- a/host/SpireHost.Driver/HookCache.Previews.cs
++++ b/host/SpireHost.Driver/HookCache.Previews.cs
+@@ -810 +810 @@
+-        List<DamageResult> list = CreatureCmd.GetDamageResultsPreview(runState, combatState, target, damage, props, dealer, cardSource);
++        List<DamageResult> list = CreatureCmd.GetDamageResultsPreview(runState, combatState, target, damage, props, dealer, cardSource, DamagePreviewTiming.Immediate);
+diff --git a/host/SpireHost.Obs/Encoding/ObsEncoder.Calc.cs b/host/SpireHost.Obs/Encoding/ObsEncoder.Calc.cs
+--- a/host/SpireHost.Obs/Encoding/ObsEncoder.Calc.cs
++++ b/host/SpireHost.Obs/Encoding/ObsEncoder.Calc.cs
+@@ -2212 +2212 @@
+-                        && (MelodyCmd.PlayedChoThisTurn(player) || MelodyCmd.PlayedKiThisTurn(player)));
++                        && (MelodyCmd.HasChoMelody(player) || MelodyCmd.HasKiMelody(player)));
+@@ -3555 +3555 @@
+-        List<DamageResult> results = CreatureCmd.GetDamageResultsPreview(_run, _cs, target, num, ValueProp.Move, player.Creature, shivCard);
++        List<DamageResult> results = CreatureCmd.GetDamageResultsPreview(_run, _cs, target, num, ValueProp.Move, player.Creature, shivCard, DamagePreviewTiming.Immediate);
+@@ -3616 +3616 @@
+-        List<DamageResult> results = CreatureCmd.GetDamageResultsPreview(_run, _cs, enemy, num, props, player.Creature, card);
++        List<DamageResult> results = CreatureCmd.GetDamageResultsPreview(_run, _cs, enemy, num, props, player.Creature, card, DamagePreviewTiming.Immediate);
+diff --git a/host/SpireHost.Obs/Encoding/ObsEncoder.Combat.cs b/host/SpireHost.Obs/Encoding/ObsEncoder.Combat.cs
+--- a/host/SpireHost.Obs/Encoding/ObsEncoder.Combat.cs
++++ b/host/SpireHost.Obs/Encoding/ObsEncoder.Combat.cs
+@@ -39 +39 @@
+-        if (MelodyCmd.PlayedThisTurn(p, CardTag.Wah))
++        if (MelodyCmd.HasWahMelody(p))
+@@ -43 +43 @@
+-        if (MelodyCmd.PlayedThisTurn(p, CardTag.Cho))
++        if (MelodyCmd.HasChoMelody(p))
+@@ -47 +47 @@
+-        if (MelodyCmd.PlayedThisTurn(p, CardTag.Ki))
++        if (MelodyCmd.HasKiMelody(p))
+diff --git a/host/SpireHost.Obs/Encoding/ObsEncoder.PublicV2.cs b/host/SpireHost.Obs/Encoding/ObsEncoder.PublicV2.cs
+--- a/host/SpireHost.Obs/Encoding/ObsEncoder.PublicV2.cs
++++ b/host/SpireHost.Obs/Encoding/ObsEncoder.PublicV2.cs
+@@ -72 +72 @@
+-            ConductorsBaton cb => _inCombat && !cb._triggeredThisTurn,
++            ConductorsBaton cb => _inCombat && cb._triggeredCompletions.Count == 0,
+diff --git a/host/SpireHost.Obs/Tests/PublicInputsV2Tests.cs b/host/SpireHost.Obs/Tests/PublicInputsV2Tests.cs
+--- a/host/SpireHost.Obs/Tests/PublicInputsV2Tests.cs
++++ b/host/SpireHost.Obs/Tests/PublicInputsV2Tests.cs
+@@ -580 +580 @@
+-                        ctx.LocalPlayer.Relics.OfType<ConductorsBaton>().First()._triggeredThisTurn = true;
++                        ctx.LocalPlayer.Relics.OfType<ConductorsBaton>().First()._triggeredCompletions.Add(1);

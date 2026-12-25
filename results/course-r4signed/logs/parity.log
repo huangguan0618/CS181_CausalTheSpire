@@ -1,0 +1,11 @@
+GPU 0 GPU-3839dbad-23e5-e282-b49e-1ae3b2e947a1 pid 134949 start on idle device, finish active job
+{"event": "pool_verified", "games": 200, "pool": "sameobs-4m-full/warm-start", "samples": 151572}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-full/dagger", "samples": 276146}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-r2-full/dagger", "samples": 410567}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-r3-full/dagger", "samples": 436527}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-r4-full/dagger", "samples": 446480}
+{"event": "loading_historical_dataset", "samples": 1721292, "seconds": 6.9826355199329555}
+indexed training collation=False
+{"event": "historical_dataset_loaded", "indexed": false, "samples": 1721292, "seconds": 60.31339692696929}
+{"event": "zero_aux_parity", "exact": true, "historical_arm": 3, "max_abs_diff": 0.0, "updates": 8}
+{"event": "zero_aux_parity", "exact": true, "historical_arm": 4, "max_abs_diff": 0.0, "updates": 8}

@@ -1,0 +1,165 @@
+{
+  "n": 500,
+  "wins": {
+    "R3": 379,
+    "R4U": 414,
+    "R4": 417,
+    "R4USigned": 408,
+    "R4WSigned": 420,
+    "R4WEarlySigned": 418
+  },
+  "matched": {
+    "R4USigned vs R4U": {
+      "gained": 21,
+      "lost": 27,
+      "net": -6,
+      "pp": -1.2,
+      "ci95_pp": [
+        -4.0,
+        1.6
+      ],
+      "p": 0.4708790136217118,
+      "holm_p": 1.0
+    },
+    "R4WSigned vs R4": {
+      "gained": 23,
+      "lost": 20,
+      "net": 3,
+      "pp": 0.6,
+      "ci95_pp": [
+        -2.0,
+        3.2
+      ],
+      "p": 0.7607916425613439,
+      "holm_p": 1.0
+    },
+    "R4WEarlySigned vs R4": {
+      "gained": 21,
+      "lost": 20,
+      "net": 1,
+      "pp": 0.2,
+      "ci95_pp": [
+        -2.2,
+        2.8
+      ],
+      "p": 1.0,
+      "holm_p": 1.0
+    }
+  },
+  "descriptive": {
+    "R4USigned vs R3": {
+      "gained": 75,
+      "lost": 46,
+      "net": 29,
+      "pp": 5.800000000000001,
+      "ci95_pp": [
+        1.6,
+        10.0
+      ],
+      "p": 0.010611459925338249
+    },
+    "R4USigned vs R4": {
+      "gained": 38,
+      "lost": 47,
+      "net": -9,
+      "pp": -1.7999999999999998,
+      "ci95_pp": [
+        -5.4,
+        1.8
+      ],
+      "p": 0.38566942011927957
+    },
+    "R4USigned vs R4WSigned": {
+      "gained": 41,
+      "lost": 53,
+      "net": -12,
+      "pp": -2.4,
+      "ci95_pp": [
+        -6.2,
+        1.4
+      ],
+      "p": 0.25644234893296924
+    },
+    "R4WSigned vs R3": {
+      "gained": 80,
+      "lost": 39,
+      "net": 41,
+      "pp": 8.200000000000001,
+      "ci95_pp": [
+        4.0,
+        12.4
+      ],
+      "p": 0.0002154893598654859
+    },
+    "R4WSigned vs R4U": {
+      "gained": 43,
+      "lost": 37,
+      "net": 6,
+      "pp": 1.2,
+      "ci95_pp": [
+        -2.2,
+        4.8
+      ],
+      "p": 0.5764306261883931
+    },
+    "R4WEarlySigned vs R3": {
+      "gained": 82,
+      "lost": 43,
+      "net": 39,
+      "pp": 7.8,
+      "ci95_pp": [
+        3.6,
+        12.2
+      ],
+      "p": 0.0006180577056348101
+    },
+    "R4WEarlySigned vs R4U": {
+      "gained": 44,
+      "lost": 40,
+      "net": 4,
+      "pp": 0.8,
+      "ci95_pp": [
+        -2.8,
+        4.4
+      ],
+      "p": 0.7436441861052041
+    },
+    "R4WEarlySigned vs R4WSigned": {
+      "gained": 19,
+      "lost": 21,
+      "net": -2,
+      "pp": -0.4,
+      "ci95_pp": [
+        -2.8,
+        2.2
+      ],
+      "p": 0.8746293123804207
+    }
+  },
+  "archived_references": [
+    "R3",
+    "R4U",
+    "R4"
+  ],
+  "execution": {
+    "signature": {
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "compute_capability": [
+        8,
+        6
+      ],
+      "torch_version": "2.10.0+cu128",
+      "cuda_version": "12.8",
+      "cublas_workspace_config": ":4096:8",
+      "host_command": [
+        "dotnet",
+        "SpireHost.dll",
+        "--serve"
+      ]
+    },
+    "devices": {
+      "cuda:0": 192
+    },
+    "groups_validated": 192
+  }
+}

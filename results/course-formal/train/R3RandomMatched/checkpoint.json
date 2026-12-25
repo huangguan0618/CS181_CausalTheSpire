@@ -1,0 +1,11 @@
+{
+  "identity": "9e3213b8d60a7932e231801684db3ec94bcc102bde23b5be6cfdd6be3d75bc8b",
+  "arm": "R3RandomMatched",
+  "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+  "version": 240,
+  "updates": 240,
+  "samples_seen": 7680,
+  "ce_samples": 468,
+  "ce_batches": 212,
+  "sha256": "7c4ef95a64b74ee8048bb336ef77ab7ad28d30376049915b4bf91e553960e809"
+}

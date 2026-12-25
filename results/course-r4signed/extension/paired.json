@@ -1,0 +1,125 @@
+{
+  "execution": {
+    "signature": {
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "compute_capability": [
+        8,
+        6
+      ],
+      "torch_version": "2.10.0+cu128",
+      "cuda_version": "12.8",
+      "cublas_workspace_config": ":4096:8",
+      "host_command": [
+        "dotnet",
+        "SpireHost.dll",
+        "--serve"
+      ]
+    },
+    "devices": {
+      "cuda:0": 189
+    },
+    "groups_validated": 189
+  },
+  "selected": {
+    "R4WSigned": "R4",
+    "R4WEarlySigned": "R4"
+  },
+  "first500": {
+    "n": 500,
+    "wins": {
+      "R4WSigned": 420,
+      "R4WEarlySigned": 418,
+      "R4": 417
+    },
+    "matched": {
+      "R4WSigned vs R4": {
+        "gained": 23,
+        "lost": 20,
+        "net": 3,
+        "pp": 0.6,
+        "ci95_pp": [
+          -2.0,
+          3.2
+        ],
+        "p": 0.7607916425613439
+      },
+      "R4WEarlySigned vs R4": {
+        "gained": 21,
+        "lost": 20,
+        "net": 1,
+        "pp": 0.2,
+        "ci95_pp": [
+          -2.2,
+          2.8
+        ],
+        "p": 1.0
+      }
+    }
+  },
+  "second500": {
+    "n": 500,
+    "wins": {
+      "R4WSigned": 412,
+      "R4WEarlySigned": 414,
+      "R4": 418
+    },
+    "matched": {
+      "R4WSigned vs R4": {
+        "gained": 20,
+        "lost": 26,
+        "net": -6,
+        "pp": -1.2,
+        "ci95_pp": [
+          -3.8,
+          1.4
+        ],
+        "p": 0.4613911821367651,
+        "holm_p": 0.9227823642735302
+      },
+      "R4WEarlySigned vs R4": {
+        "gained": 18,
+        "lost": 22,
+        "net": -4,
+        "pp": -0.8,
+        "ci95_pp": [
+          -3.2,
+          1.8
+        ],
+        "p": 0.6358280026288412,
+        "holm_p": 0.9227823642735302
+      }
+    }
+  },
+  "pooled1000": {
+    "n": 1000,
+    "wins": {
+      "R4WSigned": 832,
+      "R4WEarlySigned": 832,
+      "R4": 835
+    },
+    "matched": {
+      "R4WSigned vs R4": {
+        "gained": 43,
+        "lost": 46,
+        "net": -3,
+        "pp": -0.3,
+        "ci95_pp": [
+          -2.2,
+          1.5
+        ],
+        "p": 0.8322577540225787
+      },
+      "R4WEarlySigned vs R4": {
+        "gained": 39,
+        "lost": 42,
+        "net": -3,
+        "pp": -0.3,
+        "ci95_pp": [
+          -2.1,
+          1.4
+        ],
+        "p": 0.8243132151052077
+      }
+    }
+  }
+}

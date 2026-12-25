@@ -1,0 +1,38 @@
+{
+  "R4Signed": {
+    "parent_sha256": "e530446c957fbeeda04dd81d859f2ecd1996ef947058505a591e2f30cb5d27fa",
+    "updates": 256,
+    "samples_seen": 8192,
+    "baseline": "R4",
+    "lr": 2e-05,
+    "batch_size": 32,
+    "kl_batch_size": 32
+  },
+  "R4AllTeacher": {
+    "parent_sha256": "e530446c957fbeeda04dd81d859f2ecd1996ef947058505a591e2f30cb5d27fa",
+    "updates": 256,
+    "samples_seen": 8192,
+    "baseline": "R4",
+    "lr": 2e-05,
+    "batch_size": 32,
+    "kl_batch_size": 32
+  },
+  "R4RandomMatched": {
+    "parent_sha256": "e530446c957fbeeda04dd81d859f2ecd1996ef947058505a591e2f30cb5d27fa",
+    "updates": 256,
+    "samples_seen": 8192,
+    "baseline": "R4",
+    "lr": 2e-05,
+    "batch_size": 32,
+    "kl_batch_size": 32
+  },
+  "R4PositiveOnly": {
+    "parent_sha256": "e530446c957fbeeda04dd81d859f2ecd1996ef947058505a591e2f30cb5d27fa",
+    "updates": 256,
+    "samples_seen": 8192,
+    "baseline": "R4",
+    "lr": 2e-05,
+    "batch_size": 32,
+    "kl_batch_size": 32
+  }
+}

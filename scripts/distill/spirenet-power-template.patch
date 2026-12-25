@@ -1,0 +1,73 @@
+--- a/host/SpireHost.Obs/Vocab/Templates.cs
++++ b/host/SpireHost.Obs/Vocab/Templates.cs
+@@ -19,7 +19,7 @@
+ 
+     private static readonly string[] Empty = Array.Empty<string>();
+ 
+-    private readonly Dictionary<ModelId, string[]> _byModel = new Dictionary<ModelId, string[]>(ReferenceEqualityComparer.Instance);
++    private readonly Dictionary<ModelId, (string[] Printed, string[] WithoutAmount)> _byModel = new(ReferenceEqualityComparer.Instance);
+ 
+     public static bool Exists(string table, string key) => SpireHost.Driver.LocText.Exists(table, key);
+ 
+@@ -50,24 +50,27 @@
+     public string[] PrintedVars(AbstractModel model)
+     {
+         ModelId id = model.Id;
+-        if (_byModel.TryGetValue(id, out string[]? v))
++        if (!_byModel.TryGetValue(id, out var cached))
+         {
+-            return v;
++            string e = id.Entry;
++            string[] printed = model switch
++            {
++                CardModel => Of("cards", e + ".description"),
++                RelicModel => Of("relics", e + ".description"),
++                PotionModel => Of("potions", e + ".description"),
++                PowerModel => Exists("powers", e + ".smartDescription") ? Of("powers", e + ".smartDescription") : Of("powers", e + ".description"),
++                EnchantmentModel => Without(Union(Of("enchantments", e + ".extraCardText"), Of("enchantments", e + ".description")), "Amount"),
++                AfflictionModel => Without(Union(Of("afflictions", e + ".extraCardText"), Of("afflictions", e + ".description")), "Amount"),
++                OrbModel => Exists("orbs", e + ".smartDescription") ? Of("orbs", e + ".smartDescription") : Of("orbs", e + ".description"),
++                _ => Empty,
++            };
++            // The raw placeholders are per model, but StackType can depend on the
++            // instance amount (e.g. ShrinkPower).
++            cached = (printed, model is PowerModel ? Without(printed, PowerAmount) : printed);
++            _byModel[id] = cached;
+         }
+-        string e = id.Entry;
+-        v = model switch
+-        {
+-            CardModel => Of("cards", e + ".description"),
+-            RelicModel => Of("relics", e + ".description"),
+-            PotionModel => Of("potions", e + ".description"),
+-            PowerModel pw => PowerPrinted(pw, Exists("powers", e + ".smartDescription") ? Of("powers", e + ".smartDescription") : Of("powers", e + ".description")),
+-            EnchantmentModel => Without(Union(Of("enchantments", e + ".extraCardText"), Of("enchantments", e + ".description")), "Amount"),
+-            AfflictionModel => Without(Union(Of("afflictions", e + ".extraCardText"), Of("afflictions", e + ".description")), "Amount"),
+-            OrbModel => Exists("orbs", e + ".smartDescription") ? Of("orbs", e + ".smartDescription") : Of("orbs", e + ".description"),
+-            _ => Empty,
+-        };
+-        _byModel[id] = v;
+-        return v;
++        return !ReferenceEquals(cached.Printed, cached.WithoutAmount) && model is PowerModel power
++               && IconShowsPowerAmount(power) ? cached.WithoutAmount : cached.Printed;
+     }
+ 
+     public const string PowerAmount = "Amount";
+@@ -80,15 +83,8 @@
+     /// power - the tooltip is the only place the Amount is shown, so it is kept and the encoder writes it as a VARS row
+     /// named "Amount" (errata E-34).
+     /// </summary>
+-    private static string[] PowerPrinted(PowerModel pw, string[] names)
+-    {
+-        if (Array.IndexOf(names, PowerAmount) < 0)
+-        {
+-            return names;
+-        }
+-        bool iconShowsAmount = pw.StackType == MegaCrit.Sts2.Core.Entities.Powers.PowerStackType.Counter && !OverridesDisplayAmount(pw.GetType());
+-        return iconShowsAmount ? Without(names, PowerAmount) : names;
+-    }
++    private static bool IconShowsPowerAmount(PowerModel pw) =>
++        pw.StackType == MegaCrit.Sts2.Core.Entities.Powers.PowerStackType.Counter && !OverridesDisplayAmount(pw.GetType());
+ 
+     private static readonly Dictionary<Type, bool> s_displayOverride = new Dictionary<Type, bool>();
+ 

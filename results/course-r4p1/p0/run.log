@@ -1,0 +1,19 @@
+{"event": "pool_verified", "games": 200, "pool": "sameobs-4m-full/warm-start", "samples": 151572}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-full/dagger", "samples": 276146}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-r2-full/dagger", "samples": 410567}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-r3-full/dagger", "samples": 436527}
+{"event": "pool_verified", "games": 600, "pool": "sameobs-4m-r4-full/dagger", "samples": 446480}
+{"event": "cohort_verified", "nodes": 1920, "seconds": 7.905930523993447}
+{"event": "cpu_preparation_complete", "probes": 12, "seconds": 111.0461582611315}
+{"event": "probe_complete", "seconds": 120.82726539997384, "update": 1065}
+{"event": "probe_complete", "seconds": 124.0527794980444, "update": 3306}
+{"event": "probe_complete", "seconds": 127.2046565450728, "update": 5548}
+{"event": "probe_complete", "seconds": 130.60183452395722, "update": 7789}
+{"event": "probe_complete", "seconds": 133.6882891280111, "update": 10030}
+{"event": "probe_complete", "seconds": 136.7784609629307, "update": 12272}
+{"event": "probe_complete", "seconds": 139.8750478499569, "update": 14513}
+{"event": "probe_complete", "seconds": 142.97198073007166, "update": 16754}
+{"event": "probe_complete", "seconds": 146.06572438497096, "update": 18996}
+{"event": "probe_complete", "seconds": 149.13644704897888, "update": 21237}
+{"event": "probe_complete", "seconds": 152.23433306394145, "update": 23478}
+{"event": "probe_complete", "seconds": 155.15458255191334, "update": 25720}

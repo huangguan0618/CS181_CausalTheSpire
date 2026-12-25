@@ -1,0 +1,132 @@
+{
+  "arm": "ScratchU",
+  "config": {
+    "batch_size": 256,
+    "ema_decay": 0.995,
+    "epochs": 4,
+    "lr": 0.0002,
+    "min_lr": 1e-05,
+    "same_observation": true,
+    "seed": 2401,
+    "temperature": 1.0,
+    "warmup_steps": 200,
+    "fast_train": true
+  },
+  "pools": [
+    {
+      "pool": "sameobs-4m-full/warm-start",
+      "manifest_sha256": "7eacdac435645c24e851cbb4172b0d0897f67477d66a5d377c6bc17eab60170d",
+      "games": 200
+    },
+    {
+      "pool": "sameobs-4m-full/dagger",
+      "manifest_sha256": "fb6788dbbe4fe3ea128c235e9fc70bff6209cb57e0fb8611bfe2fbc531b3a23c",
+      "games": 600
+    },
+    {
+      "pool": "sameobs-4m-r2-full/dagger",
+      "manifest_sha256": "48a8c67a02c55ac4dea10e6e7cea4b8198a28c119d3a1e876ac739de4bd86bd3",
+      "games": 600
+    },
+    {
+      "pool": "sameobs-4m-r3-full/dagger",
+      "manifest_sha256": "02f3f606f8357cede81f6af646257d4b6e5e7af28497099d552fbd65a6d15474",
+      "games": 600
+    },
+    {
+      "pool": "sameobs-4m-r4-full/dagger",
+      "manifest_sha256": "424a4640b54a0f537c625d920c2b0258adf288f7408442c654e5355eaa89067d",
+      "games": 600
+    }
+  ],
+  "plan_entry": {
+    "parent": "runs/sameobs-4m-full/initialized.pt",
+    "sha256": "7581d5fbfc42bcb94fec61a139f2a4e4aed5f672cc55b5deb5693100d157726a",
+    "loss": "U",
+    "epochs": 4,
+    "steps": 26896,
+    "lr": 0.0002,
+    "seed": 2401,
+    "pools": 5
+  },
+  "parent_receipt": {
+    "catalog_hash": 435026937,
+    "checkpoint_sha256": "7581d5fbfc42bcb94fec61a139f2a4e4aed5f672cc55b5deb5693100d157726a",
+    "seed": 2401,
+    "student_model_config": {
+      "calc5_inputs": true,
+      "calc6_inputs": true,
+      "class_deck_mech": true,
+      "class_mech": true,
+      "combat_tactical_v2": true,
+      "crystal_mech": true,
+      "crystal_mech_v2": true,
+      "d_cond": 64,
+      "d_ff": 640,
+      "d_id": 96,
+      "d_model": 160,
+      "d_static": 128,
+      "id_dropout": 0.0,
+      "init_std": 0.02,
+      "ironclad_control_v1": true,
+      "ironclad_control_v2": true,
+      "macro_obs_v1": true,
+      "n_heads": 8,
+      "n_layers": 4,
+      "pile_forecast_v1": true,
+      "plan_slots": 1,
+      "public_inputs_v2": true,
+      "relic_mech": true,
+      "seat_symmetry": true,
+      "structured_obs": true,
+      "tactical_mech": true,
+      "value_bins": 51,
+      "value_sigma": 0.05,
+      "value_vmax": 2.5,
+      "value_vmin": -0.5
+    },
+    "student_parameters": 4029820,
+    "teacher_model_config": {
+      "calc5_inputs": true,
+      "calc6_inputs": true,
+      "class_deck_mech": true,
+      "class_mech": true,
+      "combat_tactical_v2": true,
+      "crystal_mech": true,
+      "crystal_mech_v2": true,
+      "d_cond": 64,
+      "d_ff": 1536,
+      "d_id": 96,
+      "d_model": 384,
+      "d_static": 128,
+      "id_dropout": 0.0,
+      "init_std": 0.02,
+      "ironclad_control_v1": true,
+      "ironclad_control_v2": true,
+      "macro_obs_v1": true,
+      "n_heads": 8,
+      "n_layers": 8,
+      "pile_forecast_v1": true,
+      "plan_slots": 1,
+      "public_inputs_v2": true,
+      "relic_mech": true,
+      "seat_symmetry": true,
+      "structured_obs": true,
+      "tactical_mech": true,
+      "value_bins": 51,
+      "value_sigma": 0.05,
+      "value_vmax": 2.5,
+      "value_vmin": -0.5
+    },
+    "teacher_parameters": 20432732,
+    "teacher_sha256": "c8a7ca1c4192d51245db76fada53df00b3df8d19988e36d21cc34904939ceae0",
+    "vocab_hash": -730061003
+  },
+  "start_sha256": "7581d5fbfc42bcb94fec61a139f2a4e4aed5f672cc55b5deb5693100d157726a",
+  "score_sha256": null,
+  "code_sha256": "9fc954f45d3f189e4de40e123fe35ac5f3314f950da98e49611c43b086e16a06",
+  "training_code_sha256": "bc58b81bc08c083aa65e66aa433eadc0afca1f07b81ece2aa2477b9820e24791",
+  "softkl_sha256": "33648cae086885a44b25a745880cbe9084189fc3d4e2a01a557bdfb55980a67e",
+  "digest": "6c8afe72e87d96daa4d52b1e2828a846eab73421584d06d39cb80585f2137c55",
+  "note": "Compact extract. Original digest refers to the complete cluster manifest."
+}

@@ -1,0 +1,6 @@
+indexed training collation=True
+equal 5383 22
+indexed False ms/batch 4.434126930639402
+indexed True ms/batch 1.2835667108778248
+indexed True ms/batch 1.2872027899985286
+indexed False ms/batch 4.466228431820954

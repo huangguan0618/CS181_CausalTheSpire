@@ -1,0 +1,146 @@
+{
+  "ScratchUAllTeacher": {
+    "model": "ScratchU",
+    "parent_sha256": "cb31ef1839901bc71987817deb64de120cd0734cee2d01eca8f9156bda507c7b",
+    "method": "AllTeacher",
+    "excluded": [
+      941110
+    ],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  },
+  "R3AllTeacher": {
+    "model": "R3",
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "method": "AllTeacher",
+    "excluded": [],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  },
+  "ScratchUMatchedTeacher": {
+    "model": "ScratchU",
+    "parent_sha256": "cb31ef1839901bc71987817deb64de120cd0734cee2d01eca8f9156bda507c7b",
+    "method": "MatchedTeacher",
+    "excluded": [
+      941110
+    ],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  },
+  "R3MatchedTeacher": {
+    "model": "R3",
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "method": "MatchedTeacher",
+    "excluded": [],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  },
+  "ScratchUPositiveOnly": {
+    "model": "ScratchU",
+    "parent_sha256": "cb31ef1839901bc71987817deb64de120cd0734cee2d01eca8f9156bda507c7b",
+    "method": "PositiveOnly",
+    "excluded": [
+      941110
+    ],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  },
+  "R3PositiveOnly": {
+    "model": "R3",
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "method": "PositiveOnly",
+    "excluded": [],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  },
+  "ScratchUSignedNorm": {
+    "model": "ScratchU",
+    "parent_sha256": "cb31ef1839901bc71987817deb64de120cd0734cee2d01eca8f9156bda507c7b",
+    "method": "SignedNorm",
+    "excluded": [
+      941110
+    ],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  },
+  "R3SignedNorm": {
+    "model": "R3",
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "method": "SignedNorm",
+    "excluded": [],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  },
+  "ScratchUSigned": {
+    "model": "ScratchU",
+    "parent_sha256": "cb31ef1839901bc71987817deb64de120cd0734cee2d01eca8f9156bda507c7b",
+    "method": "Signed",
+    "excluded": [
+      941110
+    ],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  },
+  "R3Signed": {
+    "model": "R3",
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "method": "Signed",
+    "excluded": [],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  },
+  "ScratchURandomMatched": {
+    "model": "ScratchU",
+    "parent_sha256": "cb31ef1839901bc71987817deb64de120cd0734cee2d01eca8f9156bda507c7b",
+    "method": "RandomMatched",
+    "excluded": [
+      941110
+    ],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  },
+  "R3RandomMatched": {
+    "model": "R3",
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "method": "RandomMatched",
+    "excluded": [],
+    "passes": 4,
+    "batch": 32,
+    "lr": 2e-05,
+    "seed": 240612,
+    "scored": 500
+  }
+}

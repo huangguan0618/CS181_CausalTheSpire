@@ -1,0 +1,11 @@
+{
+  "identity": "4b4b1b19fb65275fa0ada442d6b52f42dce2bc2c4fbd4ac6f00d2516ca83b4db",
+  "arm": "R4WEarlySigned",
+  "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+  "version": 26896,
+  "updates": 26896,
+  "samples_seen": 6885168,
+  "auxiliary_batches": 240,
+  "alpha_sum": 240.00000000000003,
+  "sha256": "76c8fc65340d2544262718a63975faad51b1b545af1fb7f77e75d3f01c4a2038"
+}

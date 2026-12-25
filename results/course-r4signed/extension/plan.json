@@ -1,0 +1,20 @@
+{
+  "R4WSigned": {
+    "updates": 26896,
+    "samples_seen": 6885168,
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "sha256": "a7669578f67d208ec4fe39c3c37d6e9c693d706dbed4349feb239384ea8fa29c"
+  },
+  "R4WEarlySigned": {
+    "updates": 26896,
+    "samples_seen": 6885168,
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "sha256": "76c8fc65340d2544262718a63975faad51b1b545af1fb7f77e75d3f01c4a2038"
+  },
+  "R4": {
+    "updates": 26896,
+    "samples_seen": 6885168,
+    "parent_sha256": "c53fc01f934d81abe2e77b5b3621eb69b14ffd63deeea954e20296c83c8d4f87",
+    "sha256": "e530446c957fbeeda04dd81d859f2ecd1996ef947058505a591e2f30cb5d27fa"
+  }
+}
